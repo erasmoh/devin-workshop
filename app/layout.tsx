@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BUILD WITH AI Medellin Card",
-  description: "Captura una foto y conviértela en una card 16-bit de BUILD WITH AI Medellin.",
+  title: "Devin Workshop Card",
+  description: "Captura una foto y conviértela en una card 16-bit de Devin Workshop.",
 };
 
 export default function RootLayout({
